@@ -1,4 +1,4 @@
-"""전작 RF 산출물의 컬럼·라벨 계약과 실패 경로를 실제 sklearn 객체로 검사한다."""
+"""전작 RF 산출물의 컬럼·라벨 규약과 실패 경로를 실제 sklearn 객체로 검사한다."""
 import pickle
 import sys
 from pathlib import Path

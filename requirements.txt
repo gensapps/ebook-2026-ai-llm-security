@@ -1,4 +1,4 @@
-# 「바이브 코딩의 시대, AI/ML·LLM 기반 보안 자동화」 실습 일반 설치 목록 (검증 환경: Linux · Python 3.10.12)
+# 「바이브 코딩으로 만드는 LLM·AI 에이전트 보안 자동화」 실습 일반 설치 목록 (검증 환경: Linux · Python 3.10.12)
 #   일반 설치: pip install -r requirements.txt
 #   검증 버전 재현: 공개 배포본의 requirements-lock.txt 사용
 #   Colab: 대부분 사전 설치되어 있어 누락분만 설치된다.
@@ -19,7 +19,8 @@ requests>=2.31
 python-dotenv>=1.0
 
 # --- Part II LLM·RAG·Agent 핵심 스택 (ch09~ch13) ---
-anthropic>=1.0          # 1.x 는 temperature 등 샘플링 인자를 정의하지 않는다 — 본문 ch09 §9.2.2
+anthropic>=1.0          # temperature 등 샘플링 인자를 정의하지 않는다(1.x·2.x 공통) — 본문 ch09 §9.2.2.
+                        # 지금 설치하면 2.x 가 깔린다. 검증 버전은 notebooks/ENVIRONMENT.md 참고
 chromadb>=0.5
 sentence-transformers>=2.2
 

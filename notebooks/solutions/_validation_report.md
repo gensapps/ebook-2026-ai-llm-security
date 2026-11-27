@@ -1,10 +1,10 @@
 # 노트북 실행 검증 결과
 
-- 보고서 갱신 일시: 2026-11-27 02:09:22
+- 보고서 갱신 일시: 2026-11-28 00:47:31
 - 실행 환경: Python 3.10.12 · anthropic 2.14.0 · mcp 1.30.0 · chromadb 1.5.9 · sentence-transformers 6.3.0 · scikit-learn 1.7.2
 - 생성 도구: `tools/validate_notebooks.py`
 - 대상: `notebooks/instructor/*.ipynb` 18개 (2026-08-29 재번호 이후 기준)
-- 허용 인프라: 없음
+- 허용 인프라: ollama
 
 `!pip install` 셀은 Colab 배포용이라 실행하지 않고, 대신 해당 패키지가 현재
 환경에 있는지 import 로 확인했다. SKIP 은 통과가 아니라 **확인하지 않았다**는
@@ -16,7 +16,7 @@
 | `ch10_prompt_engineering_xai.ipynb` | OK | 2026-10-16 02:23:36 | 172.6s | 18 cells |
 | `ch11_rag_threat_intelligence.ipynb` | OK | 2026-11-27 02:06:26 | 61.0s | 20 cells |
 | `ch12_soar_llm_agent.ipynb` | OK | 2026-10-16 02:27:31 | 272.0s | 16 cells |
-| `ch13_security_assistant_capstone.ipynb` | OK | 2026-11-27 02:07:34 | 44.0s | 18 cells |
+| `ch13_security_assistant_capstone.ipynb` | OK | 2026-11-28 00:46:48 | 43.0s | 18 cells |
 | `ch14_mcp_security_tools.ipynb` | OK | 2026-10-16 02:32:50 | 6.2s | 14 cells |
 | `ch15_multi_agent_red_blue.ipynb` | OK | 2026-10-16 02:32:56 | 54.3s | 21 cells |
 | `ch16_llm_native_siem.ipynb` | OK | 2026-10-16 02:33:50 | 18.0s | 14 cells |

@@ -35,6 +35,27 @@ Colab 노트북과 로컬 Docker 실습은 별개다. 합성 데이터에 다운
 있다. `requirements.txt`는 최소 버전 조건이므로, 그대로 설치하면 더 새 버전이 깔릴 수 있다.
 재현이 필요하면 잠금 파일의 버전을 그대로 쓴다.
 
+## 부분 재실행 기록 (2026-11-27)
+
+개정 과정에서 코드가 바뀐 ch09·ch11·ch13 세 개만 새 가상환경에서 다시 실행했다
+(**3 OK · 0 FAIL**). 나머지 15 개의 `solutions/` 출력과 `_validation_report.md` 의
+해당 행은 2026-10-16 실행 그대로다.
+
+| 구성 요소 | 이 재실행의 버전 |
+|---|---|
+| OS / Python | Linux 6.8 / 3.10.12 |
+| anthropic | 2.14.0 |
+| mcp | 1.30.0 |
+| chromadb | 1.5.9 |
+| sentence-transformers | 6.3.0 |
+| scikit-learn | 1.7.2 |
+
+`requirements.txt` 의 `anthropic>=1.0` 은 이제 2.x 를 끌어온다. 2.14.0 에서도
+`messages.create` 의 `model`·`system`·`messages`·`max_tokens`·`thinking` 인자와
+`temperature` 미정의는 1.x 와 같아, 본문 ch09 §9.2.2 의 호출 규칙은 그대로 유효하다.
+`_validation_report.md` 머리말의 "실행 환경" 줄은 **가장 최근 실행의 환경**을 적으므로,
+행마다 적힌 확인 일시와 함께 읽어야 한다.
+
 검증하지 않은 범위는 다음과 같다. 유료 API 응답의 재현성, Docker 표적을 띄우는 통합 실습,
 Colab 런타임, 다른 OS·Python 버전이다. 실행하지 않은 환경을 검증된 잠금 파일로 배포하지 않는다.
 

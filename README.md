@@ -2,7 +2,7 @@
 
 이 저장소는 도서 **「바이브 코딩으로 만드는 LLM·AI 에이전트 보안 자동화 — 미토스(Mythos)·페이블5 시대의 자동화 공격과 방어」**
 (박수현 · GenAI Labs · 2026)의 **실행 가능한 실습 노트북 + 레드·블루 자기방어 lab**입니다.
-로그 해석·RAG·Agent 자동 대응부터 자율 공격 Agent 와 방어 lab 까지 직접 실행해 볼 수 있습니다.
+로그 해석·RAG·에이전트 자동 대응부터 자율 공격 에이전트와 방어 실습까지 직접 실행해 볼 수 있습니다.
 
 - `notebooks/exercises/` — **실습본**: 빈칸(TODO)과 힌트가 들어 있어 직접 채우며 학습합니다.
 - `notebooks/solutions/` — **완성본**: 정답 코드와 실행 결과가 들어 있습니다.
@@ -42,8 +42,16 @@ jupyter lab
 ## LLM 실습 — API 키
 
 ch09 부터 여러 노트북이 Anthropic Claude API 를 사용합니다. **키가 있으면 실제로 호출하고, 없으면
-자동으로 mock** 으로 바꿔 끝까지 실행됩니다. 키는 환경변수 `ANTHROPIC_API_KEY` → 루트 `.env` →
-Colab Secrets → 실행 중 입력(getpass) 순서로 찾습니다. `.env` 는 커밋하지 마세요.
+자동으로 mock** 으로 바꿔 끝까지 실행됩니다. 키를 찾는 방법은 장마다 다릅니다.
+
+- 모든 노트북은 환경변수 `ANTHROPIC_API_KEY` 를 읽습니다.
+- ch14~ch17 은 저장소 루트의 `.env` 도 함께 읽습니다(`cp .env.example .env`).
+- Colab 에서는 Secrets 에 넣은 값을 첫 셀에서 `os.environ['ANTHROPIC_API_KEY']` 로 옮겨 주세요.
+  노트북이 Colab Secrets 를 직접 읽지는 않습니다.
+
+키가 실제로 잡혔는지는 **첫 설정 셀의 출력**으로 확인합니다 — `Real API mode` 면 실제 호출,
+`Mock mode` 면 mock 입니다. 분류 결과만 보면 둘을 구분하기 어려우니 이 줄을 먼저 보세요.
+`.env` 는 커밋하지 마세요.
 ch15(Multi-Agent)·ch24(Mythos lab)는 로컬 LLM(Ollama llama3.2:3b)을 함께 쓰며, 설치되어 있지 않으면
 역시 mock 으로 대체됩니다.
 

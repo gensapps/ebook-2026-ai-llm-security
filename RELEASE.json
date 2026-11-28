@@ -1,10 +1,10 @@
 {
   "built_on": "2026-11-28",
-  "book_version": "v29",
+  "book_version": "v30",
   "files": {
     ".env.example": "e9869829fc6e0ca32b91ae2fdc8e754c5bff0a44593c66ceeda4f16ecf5ca67d",
     ".gitignore": "230897fc4ec6323ed3f4b2cbe520f15bf6425ca525bf3c928681d38aad3faaf1",
-    "ERRATA.md": "aa4a382f0eab466a1407ec073379ab57b23f29709be663537e53c18b67564e96",
+    "ERRATA.md": "e5b8c809e0ca486cda21d18ba5dcafc5d4853ab5daa2681b1532cd1343777fbf",
     "LICENSE": "550830e6973d14b81dc725fed2592a306c8adbe8e97de7d50850ca1494addf3d",
     "README.md": "024aebc41a29d78c8d2c57054f41028c0ce24b72390480b969e3c819558c9282",
     "labs/README.md": "c7396fe4055a9e5925b4c27e8463c9bdcd50585e601a765d6036b7a2a6671e6c",
